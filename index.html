@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Samra's Coffee House — Specialty coffee, handcrafted espresso, fresh bakes, and cozy hospitality in Sahiwal. View our PKR menu and order via WhatsApp." />
+  <title>Samra's Coffee House | Specialty Coffee &amp; Café</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Inline Gold Coffee Bean Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%231E120B' stroke='%23D4AF37' stroke-width='3'/%3E%3Cpath d='M32 14c-9 0-16 8-16 18s7 18 16 18 16-8 16-18-7-18-16-18zm0 4c3 4 4 10 0 14s-3 10 0 14' fill='none' stroke='%23D4AF37' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Sticky Header & Navigation -->
+  <header class="site-header" id="header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="Samra's Coffee House Home">
+        <span class="brand-emblem" aria-hidden="true">
+          <svg viewBox="0 0 36 36" width="34" height="34" fill="none">
+            <circle cx="18" cy="18" r="16.5" stroke="currentColor" stroke-width="1.5" />
+            <path d="M18 8.5c-5 0-8.5 4.3-8.5 9.5s3.5 9.5 8.5 9.5 8.5-4.3 8.5-9.5S23 8.5 18 8.5Z" stroke="currentColor" stroke-width="1.5" />
+            <path d="M18 9.2c2.2 2.8 2.2 6.2 0 8.8-2.2 2.6-2.2 6 0 8.8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Samra's</span>
+          <span class="brand-sub">Coffee House</span>
+        </span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#menu" class="nav-link">Menu</a>
+        <a href="#about" class="nav-link">About Us</a>
+        <a href="#gallery" class="nav-link">Gallery</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="https://wa.me/923000000000?text=Assalam-o-Alaikum%20Samra's%20Coffee%20House!%20I%20would%20like%20to%20place%20an%20order." target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-sm header-cta">
+          Order on WhatsApp
+        </a>
+        <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+      <nav class="mobile-nav" aria-label="Mobile navigation">
+        <a href="#home" class="mobile-link">Home</a>
+        <a href="#menu" class="mobile-link">Menu (PKR)</a>
+        <a href="#about" class="mobile-link">About Us</a>
+        <a href="#gallery" class="mobile-link">Gallery</a>
+        <a href="#contact" class="mobile-link">Contact &amp; Timings</a>
+        <a href="https://wa.me/923000000000?text=Assalam-o-Alaikum%20Samra's%20Coffee%20House!%20I%20would%20like%20to%20place%20an%20order." target="_blank" rel="noopener noreferrer" class="btn btn-gold mobile-whatsapp-btn">
+          Order via WhatsApp
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Home / Hero Banner -->
+    <section class="hero" id="home">
+      <div class="hero-media">
+        <img src="images/hero-banner.jpg" alt="Rich golden-crema espresso pouring at Samra's Coffee House" class="hero-img" />
+        <div class="hero-overlay" aria-hidden="true"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-badge reveal">
+          <span class="gold-dot" aria-hidden="true"></span>
+          <span>Specialty Coffee &amp; Café</span>
+        </div>
+
+        <h1 class="hero-title reveal">
+          Every Cup Poured With
+          <span class="gold-italic">Warmth &amp; Craft</span>
+        </h1>
+
+        <p class="hero-subtitle reveal">
+          Step into Samra's Coffee House for rich espresso, fragrant cardamom signatures,
+          slow-steeped cold brews, and warm pastries served fresh until late evening.
+        </p>
+
+        <div class="hero-cta-group reveal">
+          <a href="#menu" class="btn btn-gold btn-lg">
+            <span>Explore Menu</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+          <a href="#contact" class="btn btn-outline-cream btn-lg">
+            <span>Visit &amp; Timings</span>
+          </a>
+        </div>
+
+        <div class="hero-highlights reveal">
+          <div class="highlight-pill">
+            <span class="highlight-value">Fresh Brew</span>
+            <span class="highlight-label">Freshly Brewed Daily</span>
+          </div>
+          <div class="highlight-divider" aria-hidden="true"></div>
+          <div class="highlight-pill">
+            <span class="highlight-value">PKR 480+</span>
+            <span class="highlight-label">Handcrafted Menu</span>
+          </div>
+          <div class="highlight-divider" aria-hidden="true"></div>
+          <div class="highlight-pill">
+            <span class="highlight-value">8 AM – 1 AM</span>
+            <span class="highlight-label">Weekend Hours</span>
+          </div>
+        </div>
+      </div>
+
+      <a href="#menu" class="scroll-cue" aria-label="Scroll down to Menu">
+        <span class="scroll-cue-text">Scroll</span>
+        <span class="scroll-cue-line" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <!-- 2. Menu Section (Prices in PKR) -->
+    <section class="section section-cream" id="menu">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Curated Selections</span>
+          <h2 class="section-title">Our Signature Menu</h2>
+          <p class="section-desc">
+            Every cup is brewed fresh to order. All prices are listed in Pakistani Rupees (PKR).
+          </p>
+        </div>
+
+        <!-- Category Filter Tabs -->
+        <div class="menu-filters reveal" role="tablist" aria-label="Menu categories">
+          <button type="button" class="filter-btn active" data-category="all" aria-pressed="true">All Items</button>
+          <button type="button" class="filter-btn" data-category="hot" aria-pressed="false">Espresso &amp; Hot</button>
+          <button type="button" class="filter-btn" data-category="cold" aria-pressed="false">Iced &amp; Cold Brew</button>
+          <button type="button" class="filter-btn" data-category="bakery" aria-pressed="false">Bakery &amp; Desserts</button>
+        </div>
+
+        <!-- Menu Cards Grid -->
+        <div class="menu-grid" id="menuGrid">
+          <!-- Espresso & Hot -->
+          <article class="menu-card reveal" data-category="hot">
+            <div class="menu-card-top">
+              <span class="menu-tag menu-tag-gold">House Favorite</span>
+              <span class="menu-price">PKR 850</span>
+            </div>
+            <h3 class="menu-item-title">Samra's Cardamom Latte</h3>
+            <p class="menu-item-desc">Velvety steamed milk over double ristretto, infused with freshly crushed green cardamom and saffron-gold dust.</p>
+            <div class="menu-card-footer">
+              <span class="menu-meta">Hot • 8 oz / 12 oz</span>
+              <a href="https://wa.me/923000000000?text=Assalam-o-Alaikum!%20I'd%20like%20to%20order%20Samra's%20Cardamom%20Latte%20(PKR%20850)." target="_blank" rel="noopener noreferrer" class="menu-order-link">Order →</a>
+            </div>
+          </article>
+
+          <article class="menu-card reveal" data-category="hot">
+            <div class="menu-card-top">
+              <span class="menu-tag">Espresso</span>
+              <span class="menu-price">PKR 720</span>
+            </div>
+            <h3 class="menu-item-title">Velvet Spanish Cortado</h3>
+            <p class="menu-item-desc">Equal parts rich double-shot espresso and warm caramelized condensed milk for a balanced, silky finish.</p>
+            <div class="menu-card-footer">
+              <span class="menu-meta">Hot • 5 oz</span>
+              <a href="https://wa.me/923000000000?text=Assalam-o-Alaikum!%20I'd%20like%20to%20order%20Velvet%20Spanish%20Cortado%20(PKR%20720)." target="_blank" rel="noopener noreferrer" class="menu-order-link">Order →</a>
+            </div>
+          </article>
+
+          <article class="menu-card reveal" data-category="hot">
+            <div class="menu-card-top">
+              <span class="menu-tag">Classic</span>
+              <span class="menu-price">PKR 680</span>
+            </div>
+            <h3 class="menu-item-title">Artisan Flat White</h3>
+            <p class="menu-item-desc">Double shot of rich espresso finished with smooth steamed milk and classic latte art.</p>
+            <div class="menu-card-footer">
+              <span class="menu-meta">Hot • 6 oz</span>
+              <a href="https://wa.me/923000000000?text=Assalam-o-Alaikum!%20I'd%20like%20to%20order%20Artisan%20Flat%20White%20(PKR%20680)." target="_blank" rel="noopener noreferrer" class="menu-order-link">Order →</a>
+            </div>
+          </article>
+
+          <article class="menu-card reveal" data-category="hot">
+            <div class="menu-card-top">
+              <span class="menu-tag menu-tag-gold">Craft Brew</span>
+              <span class="menu-price">PKR 790</span>
+            </div>
+            <h3 class="menu-item-title">Handcrafted V60 Pour Over</h3>
+            <p class="menu-item-desc">Hand-brewed filter coffee showcasing delicate floral notes, bright citrus, and a clean honey finish.</p>
+            <div class="menu-card-footer">
+              <span class="menu-meta">Hot • Brewed to Order</span>
+              <a href="https://wa.me/923000000000?text=Assalam-o-Alaikum!%20I'd%20like%20to%20order%20Handcrafted%20V60%20Pour%20Over%20(PKR%20790)." target="_blank" rel="noopener noreferrer" class="menu-order-link">Order →</a>
+            </div>
+          </article>
+
+          <!-- Iced & Cold Brew -->
+          <article class="menu-card reveal" data-category="cold">
+            <div class="menu-card-top">
+              <span class="menu-tag menu-tag-gold">Best Seller</span>
+              <span class="menu-price">PKR 920</span>
+            </div>
+            <h3 class="menu-item-title">Iced Salted Caramel Latte</h3>
+            <p class="menu-item-desc">Chilled espresso poured over cold cream, ice, and our slow-simmered salted burnt caramel.</p>
+            <div class="menu-card-footer">
+              <span class="menu-meta">Iced • 12 oz</span>
+              <a href="https://wa.me/923000000000?text=Assalam-o-Alaikum!%20I'd%20like%20to%20order%20Iced%20Salted%20Caramel%20Latte%20(PKR%20920)." target="_blank" rel="noopener noreferrer" class="menu-order-link">Order →</a>
+            </div>
+          </article>
+
+          <article class="menu-card reveal" data-category="cold">
+            <div class="menu-card-top">
+              <span class="menu-tag">Slow Steep</span>
+              <span class="menu-price">PKR 780</span>
+            </div>
+            <h3 class="menu-item-title">18-Hour Slow Cold Brew</h3>
+            <p class="menu-item-desc">Smooth, low-acidity cold coffee steeped for 18 hours and served over ice with subtle cacao notes.</p>
+            <div class="menu-card-footer">
+              <span class="menu-meta">Iced • 12 oz</span>
+              <a href="https://wa.me/923000000000?text=Assalam-o-Alaikum!%20I'd%20like%20to%20order%2018-Hour%20Slow%20Cold%20Brew%20(PKR%20780)." target="_blank" rel="noopener noreferrer" class="menu-order-link">Order →</a>
+            </div>
+          </article>
+
+          <article class="menu-card reveal" data-category="cold">
+            <div class="menu-card-top">
+              <span class="menu-tag menu-tag-gold">Chef's Special</span>
+              <span class="menu-price">PKR 980</span>
+            </div>
+            <h3 class="menu-item-title">Iced Pistachio Rose Latte</h3>
+            <p class="menu-item-desc">Creamy pistachio milk layered with espresso and a light touch of rose essence.</p>
+            <div class="menu-card-footer">
+              <span class="menu-meta">Iced • 12 oz</span>
+              <a href="https://wa.me/923000000000?text=Assalam-o-Alaikum!%20I'd%20like%20to%20order%20Iced%20Pistachio%20Rose%20Latte%20(PKR%20980)." target="_blank" rel="noopener noreferrer" class="menu-order-link">Order →</a>
+            </div>
+          </article>
+
+          <article class="menu-card reveal" data-category="cold">
+            <div class="menu-card-top">
+              <span class="menu-tag">Indulgent</span>
+              <span class="menu-price">PKR 890</span>
+            </div>
+            <h3 class="menu-item-title">Rich Dark Mocha Frappé</h3>
+            <p class="menu-item-desc">Rich dark cocoa blended with double espresso, crushed ice, and lightly sweetened vanilla cream.</p>
+            <div class="menu-card-footer">
+              <span class="menu-meta">Blended • 14 oz</span>
+              <a href="https://wa.me/923000000000?text=Assalam-o-Alaikum!%20I'd%20like%20to%20order%20Rich%20Dark%20Mocha%20Frappe%20(PKR%20890)." target="_blank" rel="noopener noreferrer" class="menu-order-link">Order →</a>
+            </div>
+          </article>
+
+          <!-- Bakery & Desserts -->
+          <article class="menu-card reveal" data-category="bakery">
+            <div class="menu-card-top">
+              <span class="menu-tag">Morning Bake</span>
+              <span class="menu-price">PKR 550</span>
+            </div>
+            <h3 class="menu-item-title">Golden Butter Croissant</h3>
+            <p class="menu-item-desc">Flaky, warm golden layers baked crisp and tender every morning to pair with your espresso.</p>
+            <div class="menu-card-footer">
+              <span class="menu-meta">Fresh Daily • Pastry</span>
+              <a href="https://wa.me/923000000000?text=Assalam-o-Alaikum!%20I'd%20like%20to%20order%20Golden%20Butter%20Croissant%20(PKR%20550)." target="_blank" rel="noopener noreferrer" class="menu-order-link">Order →</a>
+            </div>
+          </article>
+
+          <article class="menu-card reveal" data-category="bakery">
+            <div class="menu-card-top">
+              <span class="menu-tag menu-tag-gold">House Favorite</span>
+              <span class="menu-price">PKR 1,150</span>
+            </div>
+            <h3 class="menu-item-title">Saffron Pistachio Tres Leches</h3>
+            <p class="menu-item-desc">Soft sponge soaked in saffron and cardamom milk, topped with whipped cream and crushed pistachios.</p>
+            <div class="menu-card-footer">
+              <span class="menu-meta">Dessert • Generous Slice</span>
+              <a href="https://wa.me/923000000000?text=Assalam-o-Alaikum!%20I'd%20like%20to%20order%20Saffron%20Pistachio%20Tres%20Leches%20(PKR%201,150)." target="_blank" rel="noopener noreferrer" class="menu-order-link">Order →</a>
+            </div>
+          </article>
+
+          <article class="menu-card reveal" data-category="bakery">
+            <div class="menu-card-top">
+              <span class="menu-tag">Artisan Tart</span>
+              <span class="menu-price">PKR 1,250</span>
+            </div>
+            <h3 class="menu-item-title">Dark Chocolate Ganache Tart</h3>
+            <p class="menu-item-desc">Crisp cocoa sablé pastry filled with silky espresso-infused dark chocolate ganache and edible gold leaf.</p>
+            <div class="menu-card-footer">
+              <span class="menu-meta">Dessert • Signature</span>
+              <a href="https://wa.me/923000000000?text=Assalam-o-Alaikum!%20I'd%20like%20to%20order%20Dark%20Chocolate%20Ganache%20Tart%20(PKR%201,250)." target="_blank" rel="noopener noreferrer" class="menu-order-link">Order →</a>
+            </div>
+          </article>
+
+          <article class="menu-card reveal" data-category="bakery">
+            <div class="menu-card-top">
+              <span class="menu-tag">Pair With Espresso</span>
+              <span class="menu-price">PKR 480</span>
+            </div>
+            <h3 class="menu-item-title">Honey Almond Biscotti</h3>
+            <p class="menu-item-desc">Two crisp, twice-baked toasted almond and wildflower honey biscuits crafted for espresso dipping.</p>
+            <div class="menu-card-footer">
+              <span class="menu-meta">2 Pieces • Bakery</span>
+              <a href="https://wa.me/923000000000?text=Assalam-o-Alaikum!%20I'd%20like%20to%20order%20Honey%20Almond%20Biscotti%20(PKR%20480)." target="_blank" rel="noopener noreferrer" class="menu-order-link">Order →</a>
+            </div>
+          </article>
+        </div>
+
+        <p class="menu-note reveal">
+          * Oat or Almond milk upgrade available for <strong>+ PKR 180</strong>. Dine-in, takeaway, and WhatsApp pre-orders welcome.
+        </p>
+      </div>
+    </section>
+
+    <!-- 3. About Us Section -->
+    <section class="section section-espresso" id="about">
+      <div class="container about-grid">
+        <div class="about-media reveal">
+          <div class="about-frame">
+            <img src="images/about-cafe.jpg" alt="Warm wooden interior and brass pendant lighting at Samra's Coffee House" class="about-img" loading="lazy" />
+          </div>
+          <div class="about-floating-card">
+            <span class="floating-number">Fresh</span>
+            <span class="floating-text">Brewed &amp; Baked Daily</span>
+          </div>
+        </div>
+
+        <div class="about-content reveal">
+          <span class="section-eyebrow">Our Story</span>
+          <h2 class="section-title section-title-light">
+            Crafted Slowly,
+            <span class="gold-italic">Shared Warmly</span>
+          </h2>
+          <p class="about-lead">
+            Born from Samra's love for coffee and warm hospitality, our café brings a calm, welcoming space to enjoy every cup.
+          </p>
+          <p class="about-body">
+            From rich espresso drinks and cardamom signatures to warm pastries and desserts,
+            everything at Samra's Coffee House is made to help you slow down and enjoy your day.
+            Whether you are stopping by for a morning coffee or evening conversations, there is always a warm table waiting.
+          </p>
+
+          <div class="pillars">
+            <div class="pillar-item">
+              <span class="pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M12 3C7.5 3 4 6.6 4 11c0 4.4 3.5 8 8 8s8-3.6 8-8c0-4.4-3.5-8-8-8Z" />
+                  <path d="M12 4c1.8 2.4 1.8 5.4 0 7.5-1.8 2.1-1.8 5 0 7" stroke-linecap="round" />
+                </svg>
+              </span>
+              <div>
+                <h3 class="pillar-title">Quality Coffee Beans</h3>
+                <p class="pillar-desc">Rich, balanced coffee brewed fresh to bring out smooth flavor in every cup.</p>
+              </div>
+            </div>
+
+            <div class="pillar-item">
+              <span class="pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M17 8h1a4 4 0 0 1 0 8h-1M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V8Z" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M6 2v3M10 2v3M14 2v3" stroke-linecap="round" />
+                </svg>
+              </span>
+              <div>
+                <h3 class="pillar-title">Handcrafted Hospitality</h3>
+                <p class="pillar-desc">Cozy cream-toned lounges, calm acoustics, and baristas who know your order.</p>
+              </div>
+            </div>
+
+            <div class="pillar-item">
+              <span class="pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M12 2l2.4 4.9 5.4.8-3.9 3.8.9 5.4L12 14.3 7.2 16.9l.9-5.4L4.2 7.7l5.4-.8L12 2Z" stroke-linejoin="round" />
+                </svg>
+              </span>
+              <div>
+                <h3 class="pillar-title">Fresh Daily Bakery</h3>
+                <p class="pillar-desc">Artisan croissants and signature desserts baked each morning without shortcuts.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Gallery Section -->
+    <section class="section section-sand" id="gallery">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Visual Journal</span>
+          <h2 class="section-title">Inside Samra's Coffee House</h2>
+          <p class="section-desc">
+            Moments from our espresso bar, freshly baked pastries, and warm evening corners. Click any photo to view closer.
+          </p>
+        </div>
+
+        <div class="gallery-grid">
+          <button type="button" class="gallery-item reveal" data-caption="Rich Espresso Beans" data-src="images/gallery-3.jpg" aria-label="View Rich Espresso Beans">
+            <img src="images/gallery-3.jpg" alt="Whole coffee beans overflowing from a brass scoop" loading="lazy" />
+            <div class="gallery-overlay">
+              <span class="gallery-tag">Coffee Beans</span>
+              <span class="gallery-caption">Rich Espresso Beans</span>
+            </div>
+          </button>
+
+          <button type="button" class="gallery-item reveal" data-caption="Butter Croissants &amp; Gold Ganache Tart" data-src="images/gallery-4.jpg" aria-label="View Butter Croissants and Gold Ganache Tart">
+            <img src="images/gallery-4.jpg" alt="Flaky butter croissants and dark chocolate ganache tart with gold leaf" loading="lazy" />
+            <div class="gallery-overlay">
+              <span class="gallery-tag">Bakery</span>
+              <span class="gallery-caption">Butter Croissants &amp; Gold Ganache Tart</span>
+            </div>
+          </button>
+
+          <button type="button" class="gallery-item reveal" data-caption="Precision V60 Pour-Over Ritual" data-src="images/gallery-5.jpg" aria-label="View Precision V60 Pour-Over Ritual">
+            <img src="images/gallery-5.jpg" alt="Barista pouring hot water from a brass gooseneck kettle into a V60 dripper" loading="lazy" />
+            <div class="gallery-overlay">
+              <span class="gallery-tag">Craft Brew</span>
+              <span class="gallery-caption">Precision V60 Pour-Over Ritual</span>
+            </div>
+          </button>
+
+          <button type="button" class="gallery-item reveal" data-caption="Cozy Evening Café Corners" data-src="images/gallery-6.jpg" aria-label="View Cozy Evening Café Corners">
+            <img src="images/gallery-6.jpg" alt="Warm evening cafe table with two cardamom cappuccinos and amber glow" loading="lazy" />
+            <div class="gallery-overlay">
+              <span class="gallery-tag">Ambiance</span>
+              <span class="gallery-caption">Cozy Evening Café Corners</span>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Contact Section -->
+    <section class="section section-dark-contact" id="contact">
+      <div class="container">
+        <div class="section-header section-header-light reveal">
+          <span class="section-eyebrow">Visit Or Message Us</span>
+          <h2 class="section-title section-title-light">Find Your Table</h2>
+          <p class="section-desc section-desc-light">
+            Drop by for a quiet morning brew, an evening dessert date, or message us directly on WhatsApp for takeaway and table reservations.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Left Column: Address, Timings, Direct WhatsApp -->
+          <div class="contact-info-stack">
+            <div class="contact-card reveal">
+              <div class="contact-card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M12 21s-7-5.7-7-11a7 7 0 1 1 14 0c0 5.3-7 11-7 11Z" />
+                  <circle cx="12" cy="10" r="2.5" />
+                </svg>
+              </div>
+              <div class="contact-card-body">
+                <h3>Address</h3>
+                <p>Demo Address, Sahiwal</p>
+                <button type="button" class="copy-btn" id="copyAddressBtn" data-copy="Demo Address, Sahiwal">
+                  Copy Address
+                </button>
+              </div>
+            </div>
+
+            <div class="contact-card reveal">
+              <div class="contact-card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <circle cx="12" cy="12" r="9" />
+                  <path d="M12 7v5l3.5 2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <div class="contact-card-body">
+                <h3>Opening Timings</h3>
+                <ul class="timings-list">
+                  <li>
+                    <span>Monday – Thursday</span>
+                    <span>8:00 AM – 11:30 PM</span>
+                  </li>
+                  <li>
+                    <span>Friday – Sunday</span>
+                    <span>8:00 AM – 1:00 AM</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="contact-card reveal">
+              <div class="contact-card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.8a2 2 0 0 1-.4 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z" />
+                </svg>
+              </div>
+              <div class="contact-card-body">
+                <h3>Direct Contact</h3>
+                <p>Phone: 92 300 0000000<br />Email: hello@example.com</p>
+              </div>
+            </div>
+
+            <!-- Prominent WhatsApp Button -->
+            <a
+              href="https://wa.me/923000000000?text=Assalam-o-Alaikum%20Samra's%20Coffee%20House!%20I%20would%20like%20to%20inquire%20about%20a%20table%20or%20place%20an%20order."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="whatsapp-cta reveal"
+            >
+              <span class="whatsapp-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+                  <path d="M12.03 2a9.97 9.97 0 0 0-8.6 15.01L2 22l5.15-1.35A9.98 9.98 0 1 0 12.03 2Zm5.82 14.12c-.24.68-1.42 1.3-1.95 1.38-.52.08-1.18.12-1.91-.12-.45-.14-1.02-.34-1.75-.66-3.08-1.33-5.09-4.44-5.24-4.64-.15-.21-1.25-1.66-1.25-3.17s.79-2.25 1.07-2.56c.28-.31.61-.39.82-.39h.59c.19 0 .45-.07.7.53.26.62.88 2.14.95 2.3.08.15.13.34.03.54-.1.21-.15.34-.31.52-.15.18-.32.4-.46.54-.15.15-.31.32-.13.62.18.31.79 1.3 1.7 2.11 1.17 1.04 2.16 1.36 2.47 1.52.31.15.49.13.67-.08.18-.21.77-.9.98-1.21.21-.31.41-.26.69-.15.28.1 1.8.85 2.11 1 .31.15.52.23.59.36.08.13.08.75-.16 1.43Z" />
+                </svg>
+              </span>
+              <span class="whatsapp-text">
+                <strong>Chat on WhatsApp</strong>
+                <small>Quick orders, table reservations &amp; inquiries</small>
+              </span>
+              <span class="whatsapp-arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
+
+          <!-- Right Column: Quick WhatsApp Message Composer -->
+          <div class="inquiry-panel reveal">
+            <h3 class="inquiry-title">Send a Quick Order or Table Note</h3>
+            <p class="inquiry-subtitle">Fill in your details below to launch a pre-formatted message directly on WhatsApp.</p>
+
+            <form id="whatsappForm" class="inquiry-form">
+              <div class="form-group">
+                <label for="guestName">Your Name</label>
+                <input type="text" id="guestName" name="guestName" placeholder="e.g. Ayesha Khan" required />
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="visitType">Request Type</label>
+                  <select id="visitType" name="visitType">
+                    <option value="Takeaway Order">Takeaway Order</option>
+                    <option value="Table Reservation">Table Reservation</option>
+                    <option value="Catering / Events">Catering / Events</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label for="guestCount">Guests / Cups</label>
+                  <input type="text" id="guestCount" name="guestCount" placeholder="e.g. 2 guests / 3 lattes" />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="guestNotes">Order Details or Preferred Time</label>
+                <textarea id="guestNotes" name="guestNotes" rows="3" placeholder="e.g. 2x Samra's Cardamom Latte, 1x Butter Croissant for 7:30 PM..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-gold btn-lg form-submit-btn">
+                <span>Send via WhatsApp</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7Z" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-name">Samra's Coffee House</span>
+        <p class="footer-tagline">Brewed with care. Served in dark brown, cream &amp; gold.</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="#home">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#about">About Us</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <p class="footer-copy">&copy; <span id="currentYear">2026</span> Samra's Coffee House. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Gallery Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxCaption" aria-hidden="true">
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close gallery preview">&times;</button>
+    <button type="button" class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous image">&#8249;</button>
+    <figure class="lightbox-figure">
+      <img src="" alt="" id="lightboxImg" />
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+    <button type="button" class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next image">&#8250;</button>
+  </div>
+
+  <!-- Back to Top Button -->
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+      <path d="M18 15l-6-6-6 6" stroke-linecap="round" stroke-linejoin="round" />
+    </svg>
+  </button>
+
+  <!-- Subtle Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
